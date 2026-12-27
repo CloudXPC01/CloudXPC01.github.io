@@ -215,6 +215,34 @@ P['p-ggj-reels'] = (v, x, y, z, c) => {
   path(v, x, y, z, [[0, 0, 36], [0, 0, 39], [7, 0, 42]], 1.3, dk);
 };
 
+/* a bucket of popcorn: most of these reels end up on a big screen */
+P['p-agd'] = (v, x, y, z, c) => {
+  const r1 = c(RED), r2 = c(RED2), w1 = c(WHITE), w2 = c(PAPER), y1 = c(YEL3), y2 = c(YEL), y3 = c(WHITE);
+  for (let h = 0; h <= 25; h++) { const r = 10.5 + h * .2; for (let X = -17; X <= 17; X++) for (let Y = -17; Y <= 17; Y++) { const q = Math.hypot(X, Y); if (q > r || (q < r - 3 && h > 2)) continue; const k = Math.floor((Math.atan2(Y, X) / (2 * Math.PI) + 1) * 14 + .25) % 2, dim = X > r * .45; v.set(x + X, y + Y, z + h, h > 23 ? (dim ? w2 : w1) : k ? (dim ? r2 : r1) : dim ? w2 : w1); } }
+  const pop = [[0, 0, 28, 7], [-9, 2, 27, 5.5], [9, 1, 27, 5.5], [-4, 8, 27, 5], [5, 8, 27.5, 5], [0, -8, 27, 5.5], [-6, -4, 32, 5], [6, -3, 32, 5], [1, 3, 35, 5], [-12, -5, 26, 4], [12, -5, 26, 4]];
+  for (const [u, d, h, r] of pop) ball(v, x + u, y + d, z + h, r, y3, y1, y2);
+  for (const [u, d] of [[21, 9], [-20, 11], [25, 3]]) ball(v, x + u, y + d, z + 2, 2.6, y3, y1, y2);
+};
+/* the monster from the Game Design Exhibition poster: half statue, half alive, already holding the controller */
+P['p-agd-posters'] = (v, x, y, z, c) => {
+  const s1 = c(GREY), s2 = c(DGREY), s3 = c(PAPER), r1 = c(RED), r2 = c(RED2), r3 = c(RED3), wh = c(WHITE), pa = c(PAPER), dk = c(DARKER), y1 = c(YEL), y2 = c(YEL2), o = c(ORANGE);
+  v.box(x - 19, y - 9, z, x + 19, y + 11, z + 3, (X, Y, Z) => Z === z + 3 ? wh : X < x - 14 ? wh : pa); v.box(x - 15, y - 7, z + 4, x + 15, y + 8, z + 7, (X, Y, Z) => Z === z + 7 ? wh : pa);
+  const split = Z => [0, 3, 1, 4, 1, -2, 1, 3, 0][Math.floor((Z - z) / 4) % 9];
+  const skin = (X, Y, Z) => { const left = X - x < split(Z), q = (-(X - x) * .5 + (Z - z - 23) * .8) / 14; return left ? ((X * 7 + Z * 13 + Y * 5) % 23 === 0 ? s2 : q > .5 ? s3 : q < -.35 ? s2 : s1) : q > .35 ? r3 : q < -.45 ? r2 : r1; };
+  v.ell(x, y, z + 22, 17, 11, 15, skin);
+  v.ell(x - 9, y + 2, z + 9, 6, 7, 3, () => s2); v.ell(x + 9, y + 2, z + 9, 6, 7, 3, () => r2);
+  line(v, x, y, z, [-10, 0, 33], [-15, 0, 40], 3, s1); line(v, x, y, z, [-15, 0, 40], [-14, 0, 44], 1.7, s3); line(v, x, y, z, [10, 0, 33], [15, 0, 40], 3, y2); line(v, x, y, z, [15, 0, 40], [14, 0, 44], 1.7, y1);
+  /* face: a stone eye that never opened, a wide awake one, one grin across both */
+  const on = (u0, u1, h0, h1, fn) => { for (let u = u0; u <= u1; u++) for (let h = h0; h <= h1; h++) { const k = fn(u, h); if (k === undefined) continue; const q = 1 - (u / 17) ** 2 - ((h - 22) / 15) ** 2; if (q <= 0) continue; const d = Math.round(11 * Math.sqrt(q)); v.box(x + u, y + d - 1, z + h, x + u, y + d + 1, z + h, k); } };
+  on(-13, -3, 22, 31, (u, h) => inE(u, h, -8, 26, 4.6, 4.2) ? (h > 26 ? s2 : s3) : undefined);
+  on(1, 13, 20, 33, (u, h) => inE(u, h, 7, 27, 5.8, 5.8) ? (inE(u, h, 6.5, 26.5, 2.8, 2.8) ? (u === 5 && h === 28 ? wh : dk) : wh) : undefined);
+  on(-12, 12, 11, 20, (u, h) => { const top = 18 + Math.abs(u) * .12, bot = 12 + (u / 5.2) ** 2; return h <= top && h >= bot ? (h > top - 3 && (Math.abs(u + 7) <= 1 || Math.abs(u - 6) <= 1) ? wh : dk) : undefined; });
+  /* the red arm and its controller */
+  path(v, x, y, z, [[15, 3, 24], [23, 9, 23], [24, 13, 16]], 3.4, r1);
+  face(v, x, y, z, 5, 33, 5, 18, 13, 17, (u, h, d) => { const a = u - 19, b = h - 12; if (!(inE(a, b, 0, 1, 10, 5) || inE(a, b, -10, -1.5, 4, 5.5) || inE(a, b, 10, -1.5, 4, 5.5))) return;
+    if (d === 17) { if ((Math.abs(a + 7) <= 1 && Math.abs(b - 1) <= 3) || (Math.abs(a + 7) <= 3 && Math.abs(b - 1) <= 1)) return dk; if (inE(a, b, 6, 3, 1.6, 1.6)) return o; if (inE(a, b, 9, 0, 1.6, 1.6)) return y1; } return b > 3 || d === 17 ? wh : pa; });
+  for (const u of [21, 24, 27]) v.ell(x + u, y + 17, z + 17, 1.7, 2, 2.6, r3);
+};
 P['p-chaturbhuj'] = (v, x, y, z, c) => {
   const w1 = c(WOOD), w2 = c(WOOD2), w3 = c(WOOD3), ck = c(KRAFT), ck2 = c(KRAFT2), wh = c(WHITE), red = c(RED);
   line(v, x, y, z, [-19, 5, 1], [-15, -1, 14], 1.7, w2); line(v, x, y, z, [19, 5, 1], [15, -1, 14], 1.7, w2); line(v, x, y, z, [0, -12, 1], [0, -3, 30], 1.7, w2);

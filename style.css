@@ -83,9 +83,10 @@ canvas{image-rendering:pixelated}
   .words{top:var(--floor);bottom:var(--band);left:var(--pad);right:var(--pad);width:auto;gap:10px}
   .go{margin-top:auto;width:100%;gap:8px 14px;padding-bottom:10px}.btn{min-height:46px;padding:7px 14px 9px}
   .cap{bottom:108px;max-width:none;right:var(--pad)}.many{left:var(--pad);bottom:56px;justify-content:space-between}
-  .pager{right:calc(var(--pad) + 4px);bottom:calc(var(--band) + 20px);margin:0}.pager .back,.pager span{display:none}.pager button{height:38px}.go{padding-right:62px}
+  .pager{right:calc(var(--pad) + 4px);bottom:calc(var(--band) + 20px);margin:0}.pager span,.pager .on:disabled{display:none}.pager button{height:38px}.pager .on{border-left:4px solid var(--ink)}.go{padding-right:112px}.go:has(.soc){padding-right:62px}
 }
-@media (max-width:380px){.btn{padding-left:6px;padding-right:6px}.go{gap:8px 6px;padding-right:54px}.top{font-size:14px}.top nav{gap:14px}body{font-size:.94rem}}
+@media (max-width:380px){.btn{padding-left:6px;padding-right:6px}.go{gap:8px 6px;padding-right:98px}.go:has(.soc){padding-right:54px}.top{font-size:14px}.top nav{gap:14px}body{font-size:.94rem}}
+@media (max-width:340px){.pager button{width:38px}.go{padding-right:80px}.go>a:not(.btn){font-size:.8rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;transition-duration:.01s!important;transition-delay:0s!important;animation-delay:0s!important}}
 
 /* a phone on its side */

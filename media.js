@@ -581,7 +581,12 @@ window.WORK = [
   "client": "Semester 5, UID",
   "date": "2026-11",
   "desc": "<p>An Android endless runner made in Unity for my Semester 5 jury. You drive a dark three-lane road, swerve past barricades and wrecks, and flash your headlights to banish ghosts, but every flash drains the battery. Your wife's voice comes over the radio, and not every vision of her can be trusted.</p><p>Code assisted by AI. An Android build is available on request.</p>",
-  "links": [],
+  "links": [
+   {
+    "label": "Play in browser",
+    "url": "https://nightdrive-one.vercel.app"
+   }
+  ],
   "shape": "wide",
   "screens": [
    {
@@ -1180,6 +1185,76 @@ window.WORK = [
     "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1793741208/wecmutbjhzooixdlzuw5.jpg",
     "caption": "",
     "ar": 1.778
+   }
+  ]
+ },
+ {
+  "id": "p-agd",
+  "cat": "video",
+  "title": "AGD reels",
+  "lines": [
+   "AGD reels"
+  ],
+  "vibe": "Made with AI",
+  "sum": "Three reels for my department: six student films in one zoom, a producer on AI, and a game teacher on finding work.",
+  "role": "Direction",
+  "tools": [],
+  "where": "Animation and Game Design, UID, 2026. I’m the department’s social media manager. Edited with Claude Code.",
+  "client": "UID",
+  "date": "2026-12",
+  "desc": "<p>I directed these for the Animation and Game Design department at UID. Claude Code did the editing and motion.</p><p>Zebu film screening: six student films, each one hiding inside the last. The films belong to the students who made them.</p><p>Mike interview: Michael Joseph of Zebu Animation Studios and DATSI on what AI is doing to service work.</p><p>Vincent Beck podcast: he teaches game programming at Rubika. Studios are closing, so how do students compete?</p>",
+  "links": [],
+  "shape": "tall",
+  "screens": [
+   {
+    "src": "media/p-agd-1.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-agd-2.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-agd-3.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "media": [
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798390524/h4eqpz87cplpqekxh2tl.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798390524/h4eqpz87cplpqekxh2tl.jpg",
+    "caption": "Zebu film screening",
+    "ar": 0.562
+   },
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798391960/iqvzg2v7zuexufrhvrex.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798391960/iqvzg2v7zuexufrhvrex.jpg",
+    "caption": "Mike interview",
+    "ar": 0.562
+   },
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798391978/m6sywkolzwu2m45bgv3u.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798391978/m6sywkolzwu2m45bgv3u.jpg",
+    "caption": "Vincent Beck podcast",
+    "ar": 0.562
    }
   ]
  },
@@ -2175,6 +2250,88 @@ window.WORK = [
     "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1793740829/mdjwtyp4xemwjpjyry0e.jpg",
     "caption": "Ridham",
     "ar": 1.144
+   }
+  ]
+ },
+ {
+  "id": "p-agd-posters",
+  "cat": "design",
+  "title": "AGD posters",
+  "lines": [
+   "AGD posters"
+  ],
+  "vibe": "Made with AI",
+  "sum": "Posters for my department’s film screening, game exhibition and Global Game Jam.",
+  "role": "Direction",
+  "tools": [],
+  "where": "Animation and Game Design, UID, 2026. I’m the department’s social media manager.",
+  "client": "UID",
+  "date": "2026-12",
+  "desc": "<p>I directed these for the Animation and Game Design department at UID. The design work was done with AI tools.</p><p>“20+ games. 5 days.” and the volunteer call are the first slides of two Instagram carousels.</p>",
+  "links": [],
+  "shape": "tall",
+  "screens": [
+   {
+    "src": "media/p-agd-posters-1.webp",
+    "still": true,
+    "ar": 0.707,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-agd-posters-2.webp",
+    "still": true,
+    "ar": 0.707,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-agd-posters-3.webp",
+    "still": true,
+    "ar": 0.8,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-agd-posters-4.webp",
+    "still": true,
+    "ar": 0.8,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "media": [
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798391964/nnttvb2muznl1jjg0ffo.jpg",
+    "caption": "Zebu film screening",
+    "ar": 0.707
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798391967/w0bkawssqplbtl2t17y2.jpg",
+    "caption": "Game Design Exhibition",
+    "ar": 0.707
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798391969/tl04vvhvhjzenqj9aytz.jpg",
+    "caption": "20+ games in 5 days",
+    "ar": 0.8
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798391971/r6bjdtugjnwfmjb1knm8.jpg",
+    "caption": "GGJ 2027 volunteers",
+    "ar": 0.8
    }
   ]
  }
