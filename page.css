@@ -12,7 +12,7 @@
 .top [aria-current]{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:4px}
 .home-on .me{visibility:hidden}
 .card{position:fixed;z-index:10;top:58px;right:var(--pad);padding:18px 20px 16px;background:#fff3d6;color:var(--ink);box-shadow:0 -4px var(--ink),-4px 0 var(--ink),4px 0 var(--ink),0 4px var(--ink),0 8px var(--ink);transform-origin:100% 0;animation:drop .3s var(--land)}
-.card[hidden]{display:none}.card .row{display:flex;align-items:center;gap:22px;margin-top:16px}.card .row+.row{margin-top:8px}.card a:not(.btn){min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-underline-offset:.3em}
+.card[hidden]{display:none}.card .row{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;margin-top:16px}.card .row+.row{margin-top:8px}.card a:not(.btn){min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-underline-offset:.3em}
 @keyframes drop{from{transform:translateY(-14px) scaleY(.7);opacity:0}}
 /* the shelf */
 .tapes{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
@@ -55,3 +55,4 @@ kbd{display:inline-flex;align-items:center;justify-content:center;font:700 13px/
 .view button[hidden]{display:none}
 /* Windows contrast themes: the letters on the buttons are drawn in our own ink, so the buttons keep their own colours */
 @media (forced-colors:active){.btn,.pager,.shelf,.ticks i,kbd{forced-color-adjust:none}.card,.notes div{border:3px solid CanvasText}}
+@media (max-width:430px){.card .soc{gap:13px}.card .soc svg{height:17px;margin-right:5px}}
