@@ -1,63 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Portfolio | Video Editing, VFX, Design, 3D & Games</title>
-  <meta name="description" content="Portfolio of video editing, VFX, graphic design, 3D animation and game design.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Portfolio | Video Editing & VFX">
-  <meta property="og:description" content="Video editing, VFX, graphic design, 3D animation and game design.">
-  <meta name="theme-color" content="#0e0605">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link id="font-link" rel="stylesheet" data-base="Familjen+Grotesk:wght@400..700" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="assets/css/theme.css">
-  <link rel="stylesheet" href="assets/css/site.css">
-  <!-- Motion (optional): if these fail to load, the site renders fully developed and static. -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script type="module" src="assets/js/site.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shreyansh Raghuwanshi, VFX and compositing</title>
+<meta name="description" content="Animation student at UID, India. Open to remote VFX internships from January 2027.">
+<meta name="theme-color" content="#ff9466">
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Shreyansh Raghuwanshi, VFX and compositing"><meta property="og:description" content="Animation student at UID, India. Open to remote VFX internships from January 2027."><meta property="og:image" content="https://cloudxpc01.github.io/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@300;450;700&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="page.css">
 </head>
 <body>
-  <div class="safelight" aria-hidden="true"></div>
-  <div class="vignette" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="nav" id="nav">
-    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark" id="brandMark"></span><span class="brand-name" id="brandName"></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="Sections"></nav>
-    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
-  </header>
-
-  <main id="app" tabindex="-1">
-    <div class="boot" aria-label="Loading"><span></span></div>
-  </main>
-
-  <footer class="foot" id="foot"></footer>
-
-  <div class="archive" id="archive" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="archiveH" hidden>
-    <div class="archive-in">
-      <div class="archive-head">
-        <div><h2 id="archiveH">All works</h2><p class="archive-count" id="archiveCount"></p></div>
-        <button class="btn archive-close" type="button" data-archive-close>Back to selection <i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-        <div class="trays" id="trays" role="group" aria-label="Filter work by category" hidden></div>
-        <p class="line-note" id="lineNote" aria-live="polite"></p>
-      </div>
-      <div class="grid" id="grid"></div>
-    </div>
+<header class="top">
+  <a class="me" href="#" data-i="0">Shreyansh Raghuwanshi</a>
+  <nav aria-label="Main"><a class="home" href="#" data-i="0">All work</a><a class="to-about" href="#about" data-cat="about">About</a><a href="Shreyansh-Raghuwanshi-VFX-CV.pdf" target="_blank" rel="noopener">CV<span class="sr"> (PDF, opens in a new tab)</span></a><button type="button" class="contact" aria-expanded="false" aria-controls="card">Contact</button></nav>
+</header>
+<div class="card" id="card" hidden></div>
+<main class="film">
+  <div class="stage" id="stage">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div class="words" id="words" aria-live="polite"><h1>Shreyansh Raghuwanshi</h1><p>VFX and compositing. Animation student at UID, India. Open to remote VFX internships from January 2027.</p></div>
+    <nav id="switch" class="tapes" aria-label="Kinds of work"></nav>
   </div>
-
-  <div class="modal" id="modal" data-lenis-prevent hidden>
-    <div class="modal-backdrop" data-close></div>
-    <button class="m-close" type="button" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    <article class="modal-panel" id="modalPanel" role="dialog" aria-modal="true" aria-labelledby="mTitle"></article>
-  </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <noscript><p class="noscript">This portfolio needs JavaScript turned on.</p></noscript>
+</main>
+<dialog id="view" class="view" aria-label="Project">
+  <div class="frame" role="group" aria-label="Now showing"></div>
+  <p class="cap" aria-live="polite"></p>
+  <details class="notes"></details>
+  <p class="many"><button type="button" class="prev">Previous</button><span class="count"></span><button type="button" class="next">Next</button></p>
+  <button type="button" class="shut">Close</button>
+</dialog>
+<script src="media.js"></script><script src="tiny.js"></script><script src="letters.js"></script><script src="models.js"></script><script src="engine.js"></script>
+<script src="page.js"></script>
 </body>
 </html>
