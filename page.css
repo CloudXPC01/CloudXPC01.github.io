@@ -4,7 +4,7 @@
 .isles button{position:absolute;left:0;top:0;display:flex;align-items:flex-end;justify-content:center;gap:.6em;font-weight:700;color:var(--ink);white-space:nowrap}
 .isles button canvas{display:block;transition:transform .3s var(--land)}@media (hover:hover){.isles button:hover canvas{transform:translateY(-3px)}}
 .isles small{font-size:clamp(15px,1.1vw,20px);line-height:1.45}.isles u{text-decoration:none}
-.hello .words{width:42vw;z-index:3;pointer-events:none}.hello .words .go{pointer-events:auto}.hello .words .say{max-width:27em}
+.hello .words{width:42vw;z-index:3;pointer-events:none}.hello .words .go{pointer-events:auto;align-items:stretch}.hello .words .say{max-width:27em}
 .home-on .pager{visibility:hidden}
 #switch{transition:transform .5s var(--move)}.home-on #switch{transform:translateY(115%)}
 /* top bar */
@@ -35,9 +35,9 @@
 }
 @media (max-width:380px){.shelf button{width:60px}.shelf canvas{width:60px;height:40px}}
 .low .shelf{gap:6px;border-bottom-width:4px}.low .shelf button{width:62px;height:44px}.low .shelf canvas{width:60px;height:40px}.low .shelf .slot{height:36px;font-size:13px}.low .tapes .ticks{display:none}.low .card{top:44px;right:auto;left:min(200px,28vw);transform-origin:40% 0}.low.hello .card{left:var(--pad)}.low.hello .me{display:none}
-.low.hello .words{width:40vw}.low.hello .say .tools{display:none}
+.low.hello .words{width:40vw}.low.hello .say .tools,.low.hello .uid{display:none}
 .ticks[hidden]{display:none}
-.low.hello .words .go{display:none}.low .pager{bottom:8px}
+.low.hello .words .go{position:fixed;top:6px;right:16px;margin:0}.low.hello .words .go .btn:not(.watch){display:none}.low .pager{bottom:8px}
 .pager{transition:visibility 0s .7s}.home-on .pager{transition:none}
 @media (min-width:821px) and (max-height:720px){.hello:not(.low) .words{top:60px;gap:11px}.hello:not(.low) .say .tools{display:none}}
 /* keys, only where there is a keyboard to speak of */
@@ -64,3 +64,8 @@ kbd{display:inline-flex;align-items:center;justify-content:center;font:700 13px/
 .sent{outline:0}.sent p{margin-top:6px;overflow-wrap:anywhere}.sent .copy{margin-left:-6px}#card .state{font-size:15px;line-height:1.4}#card .state:not(:empty){margin-top:10px}#card .state a{min-height:0;display:inline}
 #card .or{display:flex;flex-wrap:wrap;align-items:center;gap:0 5px;margin-top:8px;font-size:15px}
 .low #card{width:min(520px,calc(100vw - 28px));right:14px;left:auto;max-height:calc(100dvh - 58px)}.low .msg{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.low .msg h2,.low .msg .long,.low .msg .row{grid-column:1/-1}.low .msg textarea{height:64px}
+/* the card's own way out, always in its corner, however far the form is scrolled; and the bar is put away while something is playing */
+#card .x{position:sticky;top:-6px;z-index:1;float:right;height:44px;margin:-8px -10px -36px 0;padding:0 10px;background:#fff3d6;color:var(--ink);font-weight:700}@media (hover:hover){#card .x:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}}
+.viewing .top{visibility:hidden}
+/* the smallest phones held sideways: the count alone, so one label does not run into the next */
+@media (max-width:620px){.low .isles small u{display:none}}

@@ -287,6 +287,75 @@ P['p-lockbeat'] = (v, x, y, z, c) => {
   rod(v, [m, y + 7, z + 9], [m + 14, y + 9, z + 7], 1.1, p.gr); rod(v, [m + 14, y + 9, z + 7], [m + 16, y + 9, z + 1], 1.1, p.gr);
 };
 
+/* Night Shift: the cat is half out of its paper */
+P['p-night-shift'] = (v, x, y, z, c) => {
+  const p = pal(c), or = c('#f08a2c'), or2 = c('#cf5f1c'), cr = c('#fff0d2'), pk = c('#f2a08c'), nv = c('#27508c'), nv2 = c('#1c3c6e'), st = c('#ffdf8a'), m = x + 2;
+  const star = (a, b) => ((a % 9 + 9) % 9 === 4 && (b % 8 + 8) % 8 === 3) || ((a % 9 + 9) % 9 === 0 && (b % 8 + 8) % 8 === 7);
+  /* the box, its paper torn along the top */
+  fill(v, m - 17, m + 17, y - 11, y + 10, z, z + 21, (X, Y, Z) => {
+    const h = Z - z, rim = 16 + Math.round(2 * Math.sin(X * .9) + 1.6 * Math.sin(X * 2.3 + Y) + 1.2 * Math.cos(Y * 1.4)); if (h > rim) return;
+    const edge = Math.abs(X - m) > 14 || Y > y + 7 || Y < y - 8; if (h > 13 && !edge) return;
+    if (h >= rim - 1) return p.wh; if (Math.abs(X - m) <= 2 || (Math.abs(Y - y) <= 2 && Math.abs(X - m) === 17)) return h % 5 === 0 ? p.gd2 : p.gd;
+    return star(Y === y + 10 ? X - m : Y, h) ? st : Y === y + 10 ? nv : nv2;
+  });
+  /* neck, head, ears */
+  v.ell(m, y, z + 15, 11, 8, 7, or);
+  v.ell(m, y, z + 29, 13.5, 9.5, 10.5, (X, Y, Z) => { const u = X - m, w = Z - z - 29; if (Y > y + 5 && (u / 7.5) ** 2 + ((w + 4.5) / 5) ** 2 < 1) return cr; return w > 3 && Math.abs(u) < 8 && Math.abs(u) % 4 < 1.4 ? or2 : Math.abs(u) > 10 && ((w + 20) % 5) < 1.6 ? or2 : or; });
+  for (const d of [-1, 1]) for (let i = 0; i <= 10; i++) { const w = 5.2 - i * .5; v.box(m + d * (8.5 + i * .18) - w, y - 2, z + 36 + i, m + d * (8.5 + i * .18) + w, y + 2, z + 36 + i, (X, Y) => Y === y + 2 && Math.abs(X - m - d * (8.5 + i * .18)) < w - 2 ? pk : or); }
+  /* the look: two green eyes under heavy brows */
+  for (const d of [-1, 1]) {
+    fill(v, m + d * 6 - 3, m + d * 6 + 3, y + 7, y + 10, z + 28, z + 32, (X, Y, Z) => { const a = (X - m) * d - 6, h = Z - z - 28; if (h > 2.6 + a * .55) return; return a >= -2 && a <= 0 && h < 4 ? p.ink : p.gn3; });
+    rod(v, [m + d * 2, y + 10, z + 30], [m + d * 10, y + 9, z + 34], 1.15, p.ink);
+  }
+  v.box(m - 1, y + 10, z + 26, m + 1, y + 11, z + 27, pk); rod(v, [m - 4, y + 10, z + 22], [m, y + 11, z + 24], .8, p.ink); rod(v, [m + 4, y + 10, z + 22], [m, y + 11, z + 24], .8, p.ink);
+  /* one paw over the edge, one scrap of paper left on the ear */
+  rod(v, [m + 11, y + 6, z + 17], [m + 12, y + 12, z + 15], 3.2, or); v.ell(m + 12, y + 13, z + 13, 3.8, 3, 3.4, cr);
+  rod(v, [m - 11, y + 6, z + 17], [m - 12, y + 12, z + 15], 3.2, or); v.ell(m - 12, y + 13, z + 13, 3.8, 3, 3.4, cr);
+  v.box(m - 13, y - 2, z + 41, m - 6, y + 3, z + 45, (X, Y, Z) => (X + Z) % 7 === 0 ? undefined : star(X, Z) ? st : nv);
+  /* the roll it came off */
+  fill(v, x - 29, x - 19, y - 14, y + 14, z, z + 10, (X, Y, Z) => { const q = Math.hypot(X - x + 24, Z - z - 5); if (q > 5.2) return; return q < 1.8 ? p.wd3 : Math.abs(Y - y) === 14 ? (Math.round(q) % 2 ? p.wh : nv) : star(Y, Math.round(Math.atan2(Z - z - 5, X - x + 24) * 5)) ? st : nv; });
+};
+
+/* Peacock Lodge: the night desk, its lamp, its bell and the key to 101 */
+P['p-peacock'] = (v, x, y, z, c) => {
+  const p = pal(c), g = c('#1f7a4d'), g2 = c('#15573a'), g3 = c('#4fb37a'), tl = c('#1d4f4a'), w1 = c('#8a4a26'), w2 = c('#6d3719'), w3 = c('#a9623a');
+  v.box(x - 27, y - 12, z, x + 27, y + 11, z + 9, (X, Y, Z) => { const u = ((X - x + 27) % 18), h = Z - z; return Y === y + 11 && u > 2 && u < 16 && h > 1 && h < 8 ? (u === 3 || u === 15 || h === 2 || h === 7 ? p.gd2 : tl) : w2; });
+  v.box(x - 29, y - 14, z + 10, x + 29, y + 13, z + 12, (X, Y, Z) => Z === z + 12 && (Y + (X >> 4)) % 7 === 0 ? w3 : w1);
+  const t = z + 13, lx = x - 10;
+  /* lamp: brass foot and stem, green glass, warm light under it */
+  v.cyl(lx, y, t, t + 1, 8, p.gd2); v.cyl(lx, y, t + 2, t + 2, 6, p.gd); v.cyl(lx, y, t + 3, t + 20, 1.6, p.gd);
+  fill(v, lx - 16, lx + 16, y - 7, y + 7, t + 16, t + 27, (X, Y, Z) => { const h = Z - t - 16, a = Math.abs(X - lx); if (Math.hypot((Y - y) / 7.6, Math.max(0, h - 1) / 10.4) > 1) return; return h < 2 ? 254 : a > 14 ? g2 : h > 8 ? g3 : h < 5 ? g2 : g; });
+  v.cyl(lx, y, t + 28, t + 29, 2.2, p.gd); rod(v, [lx + 11, y + 5, t + 16], [lx + 11, y + 5, t + 11], .7, p.gd); v.ell(lx + 11, y + 5, t + 10, 1.4, 1.4, 1.4, p.gd3);
+  /* bell */
+  v.cyl(x + 17, y - 1, t, t + 1, 8, p.ink); v.ell(x + 17, y - 1, t + 2, 7, 7, 7, (X, Y, Z) => Z < t + 2 ? undefined : X < x + 15 && Z > t + 4 ? p.wh : X > x + 20 ? p.gd2 : p.gd); v.cyl(x + 17, y - 1, t + 9, t + 11, 1.4, p.gd2);
+  /* the key, hanging over the front on its brass tag */
+  v.box(x + 4, y + 12, z + 1, x + 16, y + 14, z + 11, (X, Y, Z) => { const a = X - x - 4, h = Z - z - 1; if ((a === 0 || a === 12) && (h === 0 || h === 10)) return; return Y === y + 14 && h > 2 && h < 8 && (a === 2 || a === 10 || a === 5 || a === 7 || (a === 6 && (h === 3 || h === 7))) ? p.ink : p.gd; });
+  rod(v, [x + 10, y + 13, z + 12], [x + 10, y + 11, t + 1], .8, p.gr);
+  /* the ledger, open */
+  v.box(x - 14, y + 8, t, x + 5, y + 12, t + 1, (X, Y) => X === x - 5 || X === x - 4 ? p.wh2 : Math.abs(X - x + 4.5) > 8.6 ? p.rd2 : Y % 2 && Math.abs(X - x + 4.5) < 8 ? p.gr : p.wh);
+};
+
+/* Adda: one phone, a hand of game cards and somebody has to hold the bomb */
+P['p-adda'] = (v, x, y, z, c) => {
+  const p = pal(c), pk = c('#ff4fa3'), ye = c('#ffd23f'), bu = c('#2f5bff'), li = c('#c3adff'), sk = c('#7fd3ff'), ck = c('#c79a6b'), ck2 = c('#b98a5a'), gl = c('#35b36a');
+  const f = x - 13;
+  fill(v, f - 14, f + 14, y - 9, y - 3, z, z + 52, (X, Y, Z) => {
+    const u = X - f + 14, h = Z - z, cn = (u < 3 ? 3 - u : u > 25 ? u - 25 : 0) + (h < 3 ? 3 - h : h > 49 ? h - 49 : 0); if (cn > 3) return;
+    if (Y < y - 3 || u < 2 || u > 26 || h < 2 || h > 50) return Y === y - 3 && (u === 1 || u === 27) ? p.md : p.ink;
+    /* its screen: the name on top, four cards */
+    if (h > 40) { const a = u - 4, b = h - 43; return a >= 0 && a <= 20 && b >= 0 && b <= 5 ? (a % 5 === 4 || a === 20 ? pk : [[[1, 1, 1, 1], [1, 0, 0, 1], [1, 1, 1, 1], [1, 0, 0, 1], [1, 0, 0, 1]], [[1, 1, 1, 0], [1, 0, 0, 1], [1, 0, 0, 1], [1, 0, 0, 1], [1, 1, 1, 0]], [[1, 1, 1, 0], [1, 0, 0, 1], [1, 0, 0, 1], [1, 0, 0, 1], [1, 1, 1, 0]], [[1, 1, 1, 1], [1, 0, 0, 1], [1, 1, 1, 1], [1, 0, 0, 1], [1, 0, 0, 1]]][Math.floor(a / 5)]?.[5 - b]?.[a % 5] ? p.ink : pk) : pk; }
+    const col = u < 14 ? 0 : 1, row = h < 21 ? 0 : 1, a = u - (col ? 15 : 3), b = h - (row ? 23 : 5); if (a < 0 || a > 10 || b < 0 || b > 14) return (u * 7 + h * 5) % 11 === 0 ? ck2 : ck;
+    if ((a === 0 || a === 10) && (b === 0 || b === 14)) return ck; const k = [[ye, li], [bu, sk]][row][col]; return b > 10 && b < 13 && a > 1 && a < 6 ? p.ink : (b === 7 && a > 1 && a < 9) || (b === 5 && a > 1 && a < 7) ? (k === bu ? p.wh : p.ink) : k;
+  });
+  /* a bottle on its side, ready to spin */
+  rod(v, [x - 24, y + 9, z + 4], [x - 9, y + 11, z + 4], 4, (t) => t > .28 && t < .68 ? p.wh : gl); rod(v, [x - 9, y + 11, z + 4], [x - 2, y + 12, z + 4], 3.6, gl, 1.7); rod(v, [x - 2, y + 12, z + 4], [x + 1, y + 12, z + 4], 1.8, pk);
+  /* the bomb */
+  const bx = x + 16, by = y + 1; v.ell(bx, by, z + 12, 12.5, 11, 12.5, (X, Y, Z) => X < bx - 4 && Z > z + 17 && X > bx - 8 ? p.hi : p.ink);
+  fill(v, bx - 7, bx + 7, by + 8, by + 12, z + 4, z + 18, (X, Y, Z) => { const u = Math.abs(X - bx), w = Z - z - 11, q = Math.hypot(u, w); return q > 7 ? undefined : q > 5.6 ? p.wh : u < 2 && ((w >= -1 && w <= 4) || w === -4 || w === -3) ? p.ink : pk; });
+  v.cyl(bx, by, z + 24, z + 27, 3.6, p.gr); let q = [bx, by, z + 27]; for (let i = 1; i <= 10; i++) { const n = [bx + Math.sin(i / 10 * 2.4) * 8, by, z + 27 + i * 1.5]; rod(v, q, n, 1.1, p.wd); q = n; }
+  v.ell(q[0], q[1], q[2] + 1, 2.4, 2.4, 2.4, 254); for (const [a, b] of [[5, 2], [-4, 4], [2, 6], [6, -3], [-3, -2]]) v.box(q[0] + a, q[1], q[2] + b, q[0] + a + 1, q[1] + 1, q[2] + b + 1, ye);
+};
+
 /* clapperboard and coffee */
 P.about = (v, x, y, z, c) => {
   const p = pal(c), x0 = x - 27, x1 = x + 5;

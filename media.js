@@ -38,10 +38,10 @@ window.WORK = [
    },
    {
     "kind": "video",
-    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1797182420/vtqojoqzkjdgo1s6wgvx.mp4",
-    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1797182420/vtqojoqzkjdgo1s6wgvx.jpg",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798384439/c4eeq8ta91oxbn8cjx2h.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_0,w_1280,q_auto,f_jpg/v1798384439/c4eeq8ta91oxbn8cjx2h.jpg",
     "caption": "Breakdown",
-    "ar": 0.563
+    "ar": 1.778
    },
    {
     "kind": "video",
@@ -91,10 +91,10 @@ window.WORK = [
    },
    {
     "kind": "video",
-    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1797182426/oqtsqndzkxubdxln8pkh.mp4",
-    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1797182426/oqtsqndzkxubdxln8pkh.jpg",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798384429/tzcxbc0x63ygcx5ztaww.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_0,w_1280,q_auto,f_jpg/v1798384429/tzcxbc0x63ygcx5ztaww.jpg",
     "caption": "Breakdown",
-    "ar": 0.563
+    "ar": 1.778
    }
   ]
  },
@@ -138,10 +138,10 @@ window.WORK = [
    },
    {
     "kind": "video",
-    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1797183140/rhdafjfwiutmcdubanja.mp4",
-    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1797183140/rhdafjfwiutmcdubanja.jpg",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798384415/z0x7qsgc6ukpwwhbtsc0.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_0,w_1280,q_auto,f_jpg/v1798384415/z0x7qsgc6ukpwwhbtsc0.jpg",
     "caption": "Breakdown",
-    "ar": 0.563
+    "ar": 1.778
    }
   ]
  },
@@ -185,10 +185,10 @@ window.WORK = [
    },
    {
     "kind": "video",
-    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1797183153/vtv5kfumm20t1zrzvm1n.mp4",
-    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1797183153/vtv5kfumm20t1zrzvm1n.jpg",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798384425/gnxw6ahibs7ia59bt7sn.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_0,w_1280,q_auto,f_jpg/v1798384425/gnxw6ahibs7ia59bt7sn.jpg",
     "caption": "Breakdown",
-    "ar": 0.563
+    "ar": 1.778
    },
    {
     "kind": "video",
@@ -773,6 +773,221 @@ window.WORK = [
   ]
  },
  {
+  "id": "p-night-shift",
+  "cat": "games",
+  "title": "Night Shift",
+  "lines": [
+   "Night Shift"
+  ],
+  "vibe": true,
+  "sum": "You’re Santa’s newest elf, wrapping gifts by hand until 6 AM. The cat doesn’t want to be wrapped. Neither does the trumpet.",
+  "role": "Game design",
+  "tools": [
+   "three.js"
+  ],
+  "where": "Made for Meshy’s Someone’s Santa event, December 2026. Built with Claude Code.",
+  "client": "Someone’s Santa, Meshy",
+  "date": "2026-12",
+  "desc": "<p>Drag to roll the paper on, click to slap it over a gap. Rush and it tears. I directed the game and Claude Code wrote the code. The cat, trumpet and cactus were made in Meshy, and every sound is a real CC0 recording.</p><p>It plays in a desktop browser with a mouse.</p>",
+  "links": [
+   {
+    "label": "Play in browser",
+    "url": "https://night-shift-wrap.vercel.app"
+   }
+  ],
+  "shape": "wide",
+  "screens": [
+   {
+    "src": "media/p-night-shift.mp4",
+    "still": false,
+    "ar": 1.778,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "media": [
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798382518/orwozikggt6dw2h4so7g.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798382518/orwozikggt6dw2h4so7g.jpg",
+    "caption": "Trailer, filmed in the game",
+    "ar": 0.562
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382510/evremuer3wc1kpteuimq.jpg",
+    "caption": "The cat has opinions",
+    "ar": 1.778
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382520/w3julwjfxd4hkdurrsj2.jpg",
+    "caption": "Cover the bell before it honks",
+    "ar": 1.778
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382507/uq0rrkl2x6anrjscdpok.jpg",
+    "caption": "What a jammed belt does",
+    "ar": 1.778
+   }
+  ]
+ },
+ {
+  "id": "p-peacock",
+  "cat": "games",
+  "title": "Peacock Lodge",
+  "lines": [
+   "Peacock",
+   "Lodge"
+  ],
+  "vibe": true,
+  "sum": "You work the desk of a two-room railway lodge on a rainy night. You get one ledger, two keys and a kettle.",
+  "role": "Game design",
+  "tools": [
+   "three.js"
+  ],
+  "where": "My OpenGame Jam #1 entry, December 2026. Built with Claude Code and Codex.",
+  "client": "OpenGame Jam #1",
+  "date": "2026-12",
+  "desc": "<p>Guests come in from the rain, trains run late, and you have to remember who was promised which room. I directed the game, and Claude Code and Codex wrote the code. The train and the fridge are Meshy models, and the station announcer is an AI voice.</p><p>It plays in a desktop browser with a mouse and keyboard.</p>",
+  "links": [
+   {
+    "label": "Play in browser",
+    "url": "https://opengame.io/g/eny78emxqa"
+   }
+  ],
+  "shape": "wide",
+  "screens": [
+   {
+    "src": "media/p-peacock.mp4",
+    "still": false,
+    "ar": 1.778,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "media": [
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798382535/y3axxvhynndeyqfr0vsq.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798382535/y3axxvhynndeyqfr0vsq.jpg",
+    "caption": "Trailer, real gameplay",
+    "ar": 1.778
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382579/thkiukwrm39g1j1d8h6m.jpg",
+    "caption": "Mr Salvi, soaked, with no booking",
+    "ar": 1.778
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382577/m1w5cgkafnefwmgh9d3e.jpg",
+    "caption": "The desk",
+    "ar": 1.778
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382527/una2lqhjdvsig1mj9ltw.jpg",
+    "caption": "Raju and the auto",
+    "ar": 1.778
+   }
+  ]
+ },
+ {
+  "id": "p-adda",
+  "cat": "games",
+  "title": "Adda",
+  "lines": [
+   "Adda"
+  ],
+  "vibe": true,
+  "sum": "23 party games with no ads. In 14 of them, everyone plays on their own phone.",
+  "role": "Game design",
+  "tools": [
+   "JavaScript",
+   "three.js"
+  ],
+  "where": "A web app for phones, December 2026. Built with Claude Code.",
+  "client": "Web app",
+  "date": "2026-12",
+  "desc": "<p>Adda is Hindi for the place where friends hang out. There’s a bottle to spin, a bomb to pass, air hockey, quizzes and more. I directed it and Claude Code wrote the code.</p><p>It opens in the browser, and you can add it to your home screen.</p>",
+  "links": [
+   {
+    "label": "Open the app",
+    "url": "https://adda-party-3bfad.web.app"
+   }
+  ],
+  "shape": "tall",
+  "screens": [
+   {
+    "src": "media/p-adda-1.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-adda-2.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "src": "media/p-adda-3.mp4",
+    "still": false,
+    "ar": 0.563,
+    "plate": false,
+    "start": 0,
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "media": [
+   {
+    "kind": "video",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798383021/rbinkxdpmt3w4h0shjzs.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798383021/rbinkxdpmt3w4h0shjzs.jpg",
+    "caption": "Six of the games",
+    "ar": 0.563
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382827/kqllzeccgznrqqvze11x.jpg",
+    "caption": "Tonight’s lineup",
+    "ar": 0.563
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382829/ldgky21hqjbn1hbfzeni.jpg",
+    "caption": "Spin the Bottle",
+    "ar": 0.563
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798382825/n3dnunxljhfbpp5wqgjc.jpg",
+    "caption": "Pass the Bomb",
+    "ar": 0.563
+   },
+   {
+    "kind": "image",
+    "url": "https://res.cloudinary.com/fszu09p2/image/upload/v1798383028/ddscfnok2ppu2ck2c4es.jpg",
+    "caption": "Stack Tower",
+    "ar": 0.563
+   }
+  ]
+ },
+ {
   "id": "p-blinkit",
   "cat": "video",
   "title": "Blinkit ad film",
@@ -1298,8 +1513,8 @@ window.WORK = [
   "media": [
    {
     "kind": "video",
-    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1793741251/psgsmej6jcc4iozenmu2.mp4",
-    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1793741251/psgsmej6jcc4iozenmu2.jpg",
+    "url": "https://res.cloudinary.com/fszu09p2/video/upload/v1798384409/z31kslwfqlkqqxe528ct.mp4",
+    "poster": "https://res.cloudinary.com/fszu09p2/video/upload/so_1,w_1280,q_auto,f_jpg/v1798384409/z31kslwfqlkqqxe528ct.jpg",
     "caption": "Preview",
     "ar": 1.778
    }
