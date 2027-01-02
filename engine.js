@@ -12,7 +12,7 @@ const HELP = 'The film clips belong to their owners.', KU = 'KCEIL, Karnavati Un
   'p-tk-title': { sum: 'The film’s title, standing in the courtyard like cut paper. I rotoscoped the kid so the title sits behind him.' },
   'p-tk-screen': { sum: 'The cinema was playing a recent film. I cleaned the screen and put a 1917 Chaplin silent on it, for a kid watching from outside.' },
   'p-tk-booth': { sum: 'The booth glass reflected a recent film and the dust was real. I painted both out, then added Chaplin and CG dust.' },
-  'p-tk-note': { sum: 'A real one would never land on cue. This one is CG, animated in Maya.' },
+  'p-tk-note': { sum: 'A real one would never land on cue. This one is CG, animated in Maya by Shria.' },
   'p-traffic-light': { sum: 'A performer trapped behind the lens of a traffic signal. The lamp plate was made with Gemini.', role: 'Keying, compositing', tools: ['After Effects'], where: UIDC, desc: 'My main assignment for the VFX &amp; Compositing module. The lamp plate was made with Gemini. The performer was filmed on green screen, and I composited them behind the lens in After Effects.' },
   'p-spells': { sum: 'I cut her out and gave her a castle. The castle is AI-generated.', role: 'Roto, effects, compositing, colour', where: UIDC },
   'p-banana': { sum: 'Neither was the plushie. I filmed two hands, a piece of paper and an empty counter.', role: 'Filming, tracking, compositing', where: UIDC, more: 'Banana by Arkify 3D, plushie by minorin_, both on Sketchfab.', desc: 'A banana and a plush character are added to the counter while the live-action handoff plays out. Banana model by Arkify 3D, plushie model by minorin_, both on Sketchfab.' },

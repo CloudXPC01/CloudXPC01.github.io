@@ -154,14 +154,13 @@ window.WORK = [
    "no note."
   ],
   "sum": "A CG ₹200 note skidding onto a sack and settling on cue.",
-  "role": "Animation, CG render, compositing",
+  "role": "Compositing",
   "tools": [
-   "Maya",
    "After Effects"
   ],
   "client": "Time Khoti, ZEBU live-action short film",
   "date": "2026-12",
-  "desc": "<p>The moment the money arrives for Aadi's ticket. A real note would never land on cue, so I animated it in Maya, rendered it as a CG pass and comped it onto the plate in After Effects with a tracked contact shadow.</p>",
+  "desc": "<p>The moment the money arrives for Aadi's ticket. A real note would never land on cue, so Shria animated and rendered it in Maya. I comped it onto the plate in After Effects with a tracked contact shadow.</p>",
   "links": [],
   "shape": "wide",
   "screens": [
